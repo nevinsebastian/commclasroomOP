@@ -1,4 +1,2 @@
-Community Classroom ok da OP
-Shivam first contribution
-this is used to make pull command
-use upstream button
+Community Classroomn OP
+Venkata Sai says that this community is amazing.
