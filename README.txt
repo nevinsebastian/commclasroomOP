@@ -1,4 +1,4 @@
-Community Classroom ok da OP
-Shivam first contribution
-this is used to make pull command
-use upstream button
+Community Classroom
+Just watched you tutorial on git/github which is the best available online.
+Greatly explained with relevant examples and working behind every command.
+Thank you SIR !!
